@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة الإدارة الحديثة</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container"> 
+        <header>
+            <h1>مدونة الإدارة الحديثة</h1>
+            <p>مساحتك الخاصة لمشاركة الأفكار بهدوء</p> 
+        </header>
+
+        <section class="form-card">
+            <h2> أنشئ منشوراً جديداً</h2>
+            <form id="postForm">
+                <input type="text" id="titleInput" placeholder="ما هو عنوان المنشور؟" required>
+                <textarea id="bodyInput" rows="3" placeholder="اكتب محتوى المنشور هنا..." required></textarea>
+                <button type="submit" class="add-btn">نشر الآن</button>
+            </form>
+        </section>
+
+        <div id="loading"></div>
+        <div id="postsContainer"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
